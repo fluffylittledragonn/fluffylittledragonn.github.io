@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+
+# Main pages
+Allow: /
+Allow: /#how-it-works
+Allow: /#features
+Allow: /#testimonials
+Allow: /#pricing
+Allow: /#faq
+
+# Disallow admin/backend paths (if any exist in the future)
+Disallow: /admin/
+Disallow: /api/
+Disallow: /*.json$
+
+# Sitemap location
+Sitemap: https://cupid.ai/sitemap.xml
+
+# Crawl delay (optional - helps with server load)
+Crawl-delay: 1
