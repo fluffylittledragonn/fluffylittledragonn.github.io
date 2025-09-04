@@ -15,7 +15,7 @@ Disallow: /api/
 Disallow: /*.json$
 
 # Sitemap location
-Sitemap: https://cupid.ai/sitemap.xml
+Sitemap: https://cupidai.co.uk/sitemap.xml
 
 # Crawl delay (optional - helps with server load)
 Crawl-delay: 1

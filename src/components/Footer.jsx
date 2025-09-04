@@ -78,9 +78,8 @@ const Footer = () => {
               The AI that breaks you out of dating app prison. Stop playing their rigged game. Start winning.
             </p>
             <div className="flex flex-col gap-2 text-sm text-gray-500">
-              <div>2,847+ men escaped the matrix</div>
-              <div>87% response rate vs 0.6% on apps</div>
-              <div>3 free credits - results before payment</div>
+              <div>Made by WHISPER SIGNAL LIMITED</div>
+              <div>Company number: 16652808</div>
             </div>
           </div>
 

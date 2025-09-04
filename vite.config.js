@@ -10,4 +10,5 @@ export default defineConfig({
       "@": path.resolve(__dirname, "./src"),
     },
   },
+  base: '/', // 👈 this ensures assets resolve correctly on GitHub Pages
 })
